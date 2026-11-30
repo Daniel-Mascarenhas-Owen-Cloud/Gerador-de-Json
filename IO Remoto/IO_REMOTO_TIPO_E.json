@@ -15,7 +15,7 @@
          "createSocketMonitorPoint": false,
          "enabled": true,
          "encapsulated": false,
-         "host": "10.0.0.1",
+         "host": "000.000.000.000",
          "maxReadBitCount": 2000,
          "maxReadRegisterCount": 125,
          "maxWriteRegisterCount": 120,
