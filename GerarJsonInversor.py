@@ -99,6 +99,10 @@ if tipo_inversor == "C":
         with open("Inversores/INV_C/Sungrow.json", "r", encoding="utf-8") as origem:
             destino.write(origem.read())
 
+if tipo_inversor == "D":
+    with open(f"saida/inversor{skid}.json", "a", encoding="utf-8") as destino:
+        with open("Inversores/INV_D/Sungrow.json", "r", encoding="utf-8") as origem:
+            destino.write(origem.read())
 
 if tipo_inversor == "E":
     with open(f"saida/inversor{skid}.json", "a", encoding="utf-8") as destino:
