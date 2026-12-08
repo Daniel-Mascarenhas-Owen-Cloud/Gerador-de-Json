@@ -4331,7 +4331,17 @@
       "slaveMonitor":true,
       "socketMonitor":false
    },
-   "eventDetectors":[],
+   "eventDetectors":[
+            {
+               "xid":"USN_Inv_1.1_STA_0_Monitor de Conexão",
+               "type":"BINARY_STATE",
+               "alarmLevel":"URGENT",
+               "state":false,
+               "durationType":"MINUTES",
+               "duration":5,
+               "alias":"UFV Nome Usina - Skid x - Inversor 1.1 - Sem Comunicação"
+            }
+         ],
    "engineeringUnits":"",
    "purgeStrategy":"PERIOD",
    "chartColour":null,
