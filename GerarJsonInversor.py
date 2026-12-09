@@ -56,7 +56,7 @@ if os.path.exists(destino):
 
 os.rename("saida/inicio.json", destino)
 
-while tipo_inversor not in ("B", "C", "D", "E", "F", "G"):
+while tipo_inversor not in ("B", "C", "D", "E", "F", "G", "H"):
     print("Tipo inválido!")
     tipo_inversor = input("Qual o tipo do inversor?\n")
 
