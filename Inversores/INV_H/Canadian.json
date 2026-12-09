@@ -1,0 +1,22 @@
+{
+  "xid": "USN_Time Stamps",
+  "type": "META",
+  "alarmLevels": {
+    "CONTEXT_POINT_DISABLED": "URGENT",
+    "RESULT_TYPE_ERROR": "URGENT",
+    "SCRIPT_ERROR": "URGENT"
+  },
+  "enabled": true,
+  "name": "USN_Time Stamps"
+},
+{
+  "xid": "USN_Dados Calculados",
+  "type": "META",
+  "alarmLevels": {
+    "CONTEXT_POINT_DISABLED": "URGENT",
+    "RESULT_TYPE_ERROR": "URGENT",
+    "SCRIPT_ERROR": "URGENT"
+  },
+  "enabled": true,
+  "name": "USN_Dados Calculados"
+},
