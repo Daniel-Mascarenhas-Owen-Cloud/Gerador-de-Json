@@ -124,7 +124,7 @@ while True:
     if action in ["SMARTLOGGER", "2"] or gerarTudo:
 
         qtd_skids = int(input("Quantos Skids existem? "))
-        tipo_smart = input("Tipo do SmartLogger (A, C, E ou X): ").strip().upper()
+        tipo_smart = input("Tipo do SmartLogger (A, D, E ou X): ").strip().upper()
 
         for i in range(qtd_skids):
 

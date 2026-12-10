@@ -24,7 +24,7 @@ quantidade_smartloggers = (
 )
 
 
-while tipo_smartlogger not in ("A", "C", "E", "X"):
+while tipo_smartlogger not in ("A", "D", "E", "X"):
     print("Tipo inválido!")
     tipo_smartlogger = input("Qual o tipo do smartlogger?\n").strip().upper()
 
