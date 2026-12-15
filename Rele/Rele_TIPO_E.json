@@ -44,7 +44,7 @@
             "offset": 2008,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -91,7 +91,7 @@
             "offset": 2009,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -138,7 +138,7 @@
             "offset": 2010,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -185,7 +185,7 @@
             "offset": 2020,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -232,7 +232,7 @@
             "offset": 2021,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -279,7 +279,7 @@
             "offset": 3080,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -326,7 +326,7 @@
             "offset": 3081,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -373,7 +373,7 @@
             "offset": 3082,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -420,7 +420,7 @@
             "offset": 2022,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -467,7 +467,7 @@
             "offset": 2023,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -514,7 +514,7 @@
             "offset": 2024,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -561,7 +561,7 @@
             "offset": 2016,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -608,7 +608,7 @@
             "offset": 2017,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -655,7 +655,7 @@
             "offset": 2018,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -702,7 +702,7 @@
             "offset": 2013,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -749,7 +749,7 @@
             "offset": 2014,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -796,7 +796,7 @@
             "offset": 2015,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -843,7 +843,7 @@
             "offset": 2006,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -908,7 +908,7 @@
             "offset": 2047,
             "registerCount": 0,
             "settableOverride": true,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -955,7 +955,7 @@
             "offset": 0,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": true,
             "socketMonitor": false
          },
@@ -1011,7 +1011,7 @@
             "offset": 2025,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1058,7 +1058,7 @@
             "offset": 2026,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1105,7 +1105,7 @@
             "offset": 2027,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1152,7 +1152,7 @@
             "offset": 2031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1199,7 +1199,7 @@
             "offset": 2032,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1246,7 +1246,7 @@
             "offset": 2033,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1293,7 +1293,7 @@
             "offset": 2028,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1340,7 +1340,7 @@
             "offset": 2029,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1387,7 +1387,7 @@
             "offset": 2030,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1434,7 +1434,7 @@
             "offset": 2034,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1481,7 +1481,7 @@
             "offset": 2035,
             "registerCount": 1,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1528,7 +1528,7 @@
             "offset": 2036,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1575,7 +1575,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1631,7 +1631,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1687,7 +1687,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1743,7 +1743,7 @@
             "offset": 6027,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1799,7 +1799,7 @@
             "offset": 6027,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1855,7 +1855,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1911,7 +1911,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -1967,7 +1967,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2023,7 +2023,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2079,7 +2079,7 @@
             "offset": 6026,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2135,7 +2135,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2191,7 +2191,7 @@
             "offset": 6027,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2247,7 +2247,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2303,7 +2303,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2359,7 +2359,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2415,7 +2415,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2471,7 +2471,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2527,7 +2527,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2583,7 +2583,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2639,7 +2639,7 @@
             "offset": 6031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2695,7 +2695,7 @@
             "offset": 6031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2751,7 +2751,7 @@
             "offset": 6031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2807,7 +2807,7 @@
             "offset": 6031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2863,7 +2863,7 @@
             "offset": 6030,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2919,7 +2919,7 @@
             "offset": 6030,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -2975,7 +2975,7 @@
             "offset": 6031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3031,7 +3031,7 @@
             "offset": 6031,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3087,7 +3087,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3143,7 +3143,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3199,7 +3199,7 @@
             "offset": 6033,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3255,7 +3255,7 @@
             "offset": 6033,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3311,7 +3311,7 @@
             "offset": 6033,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3367,7 +3367,7 @@
             "offset": 6033,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3423,7 +3423,7 @@
             "offset": 6033,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3479,7 +3479,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3535,7 +3535,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3591,7 +3591,7 @@
             "offset": 6032,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3647,7 +3647,7 @@
             "offset": 6032,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3703,7 +3703,7 @@
             "offset": 6032,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3759,7 +3759,7 @@
             "offset": 6027,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3815,7 +3815,7 @@
             "offset": 6029,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3871,7 +3871,7 @@
             "offset": 6027,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3927,7 +3927,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -3983,7 +3983,7 @@
             "offset": 6038,
             "registerCount": 0,
             "settableOverride": false,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -4039,7 +4039,7 @@
             "offset": 3426,
             "registerCount": 0,
             "settableOverride": true,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
@@ -4086,7 +4086,7 @@
             "offset": 3427,
             "registerCount": 0,
             "settableOverride": true,
-            "slaveId": 1,
+            "slaveId":1,
             "slaveMonitor": false,
             "socketMonitor": false
          },
