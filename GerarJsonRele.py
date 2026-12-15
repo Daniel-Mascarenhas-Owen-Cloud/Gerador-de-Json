@@ -38,7 +38,7 @@ conteudo = (
     conteudo
         .replace("USN", prefix_usina)
         .replace("000.000.000.000", IP)
-        .replace("Usina", usina)
+        .replace("Nome Usina", usina)
         .replace('"slaveId":1,', f'"slaveId":{slave_id},')
         .replace("RELE1", f"RELE{numero_rele}")
         .replace("Cabine 1", f"Cabine {cabine}")
