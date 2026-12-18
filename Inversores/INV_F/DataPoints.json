@@ -1528,62 +1528,6 @@
    "tolerance":0.0
 },
 {
-   "xid":"USN_Inv_1.1_ALM_Sobretensão Entrada String",
-   "loggingType":"ON_CHANGE",
-   "intervalLoggingPeriodType":"MINUTES",
-   "intervalLoggingType":"INSTANT",
-   "purgeType":"YEARS",
-   "pointLocator":{
-      "range":"INPUT_STATUS",
-      "modbusDataType":"BINARY",
-      "additive":0.0,
-      "bit":0,
-      "charset":"ASCII",
-      "multiplier":1.0,
-      "offset":2518,
-      "registerCount":0,
-      "settableOverride":false,
-      "slaveId":1,
-      "slaveMonitor":false,
-      "socketMonitor":false
-   },
-   "eventDetectors":[
-      {
-         "xid":"USN_Inv_1.1_ALM_1_Sobretensão Entrada String",
-         "type":"BINARY_STATE",
-         "alarmLevel":"CRITICAL",
-         "state":true,
-         "durationType":"SECONDS",
-         "duration":0,
-         "alias":"UFV Nome Usina - Skid x - Inversor 1.1 - Sobretensão Entrada String (Alarme Atuado)"
-      }
-   ],
-   "engineeringUnits":"",
-   "purgeStrategy":"PERIOD",
-   "chartColour":null,
-   "chartRenderer":null,
-   "dataSourceXid":"USN_SMART1_INV_F_1a5",
-   "defaultCacheSize":1,
-   "description":"",
-   "deviceName":"USN_SMART1_INV_F_1a5",
-   "discardExtremeValues":false,
-   "discardHighLimit":1.7976931348623157E308,
-   "discardLowLimit":-1.7976931348623157E308,
-   "enabled":true,
-   "eventTextRenderer":{
-      "type":"EVENT_NONE"
-   },
-   "intervalLoggingPeriod":5,
-   "name":"USN_Inv_1.1_ALM_Sobretensão Entrada String",
-   "purgePeriod":1,
-   "purgeValuesLimit":100,
-   "textRenderer":{
-      "type":"PLAIN",
-      "suffix":""
-   },
-   "tolerance":0.0
-},
-{
    "xid":"USN_Inv_1.1_ALM_Conexão Reversa CC",
    "loggingType":"ON_CHANGE",
    "intervalLoggingPeriodType":"MINUTES",
@@ -1607,7 +1551,7 @@
       {
          "xid":"USN_Inv_1.1_ALM_1_Conexão Reversa CC",
          "type":"BINARY_STATE",
-         "alarmLevel":"URGENT",
+         "alarmLevel":"CRITICAL",
          "state":true,
          "durationType":"SECONDS",
          "duration":0,
@@ -2223,7 +2167,7 @@
       {
          "xid":"USN_Inv_1.1_ALM_1_Sobretensão CC",
          "type":"BINARY_STATE",
-         "alarmLevel":"URGENT",
+         "alarmLevel":"CRITICAL",
          "state":true,
          "durationType":"SECONDS",
          "duration":0,
@@ -2247,62 +2191,6 @@
    },
    "intervalLoggingPeriod":5,
    "name":"USN_Inv_1.1_ALM_Sobretensão CC",
-   "purgePeriod":1,
-   "purgeValuesLimit":100,
-   "textRenderer":{
-      "type":"PLAIN",
-      "suffix":""
-   },
-   "tolerance":0.0
-},
-{
-   "xid":"USN_Inv_1.1_ALM_String Invertida",
-   "loggingType":"ON_CHANGE",
-   "intervalLoggingPeriodType":"MINUTES",
-   "intervalLoggingType":"INSTANT",
-   "purgeType":"YEARS",
-   "pointLocator":{
-      "range":"INPUT_STATUS",
-      "modbusDataType":"BINARY",
-      "additive":0.0,
-      "bit":0,
-      "charset":"ASCII",
-      "multiplier":1.0,
-      "offset":2526,
-      "registerCount":0,
-      "settableOverride":false,
-      "slaveId":1,
-      "slaveMonitor":false,
-      "socketMonitor":false
-   },
-   "eventDetectors":[
-      {
-         "xid":"USN_Inv_1.1_ALM_1_String Invertida",
-         "type":"BINARY_STATE",
-         "alarmLevel":"CRITICAL",
-         "state":true,
-         "durationType":"SECONDS",
-         "duration":0,
-         "alias":"UFV Nome Usina - Skid x - Inversor 1.1 - String com Polaridade Invertida (Alarme Atuado)"
-      }
-   ],
-   "engineeringUnits":"",
-   "purgeStrategy":"PERIOD",
-   "chartColour":null,
-   "chartRenderer":null,
-   "dataSourceXid":"USN_SMART1_INV_F_1a5",
-   "defaultCacheSize":1,
-   "description":"",
-   "deviceName":"USN_SMART1_INV_F_1a5",
-   "discardExtremeValues":false,
-   "discardHighLimit":1.7976931348623157E308,
-   "discardLowLimit":-1.7976931348623157E308,
-   "enabled":true,
-   "eventTextRenderer":{
-      "type":"EVENT_NONE"
-   },
-   "intervalLoggingPeriod":5,
-   "name":"USN_Inv_1.1_ALM_String Invertida",
    "purgePeriod":1,
    "purgeValuesLimit":100,
    "textRenderer":{
